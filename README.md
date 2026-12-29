@@ -22,5 +22,5 @@ ZeppOsGpxRouteFile). Лицензия Gadgetbridge — AGPLv3, производ�
 `-v` перед командой включает подробный лог.
 
 Статус: рукопожатие и `battery` проверены на реальных часах (T-Rex 3).
-Загрузка файлов проверена только на эмуляторе часов; для file transfer v3 нужно заполнить
+Загрузка файлов проверена только на часах Amazfit T-Rex 3; для file transfer v3 нужно заполнить
 `CHAR_FT_V3_SEND` / `CHAR_FT_V3_RECV` в `zepp/ble.py` (см. `ftinfo`).
